@@ -18,3 +18,4 @@ https://github.com/wanessarodnasc/easy-pay/blob/master/src/main/resources/docume
 3. Desabilita Empresa
 
 https://github.com/wanessarodnasc/easy-pay/blob/master/src/main/resources/documents/DESABILITAR%20EMPRESA.png
+
