@@ -8,11 +8,17 @@ Essas empresas precisão ter um cadastro junto ao banco e esse cadastro fornecer
 ![](https://github.com/wanessarodnasc/easy-pay/blob/master/src/main/resources/documents/REGISTRAR%20EMPRESA%20PARCEIRA.png)
 
 
-2. Atualiza dados empresa
+2. Atualiza credenciais
 
-![](https://github.com/wanessarodnasc/easy-pay/blob/master/src/main/resources/documents/ATUALIZA%20CREDENCIAIS.png)![](https://github.com/wanessarodnasc/easy-pay/blob/master/src/main/resources/documents/ATUALIZAR%20DADOS.png)
+![](https://github.com/wanessarodnasc/easy-pay/blob/master/src/main/resources/documents/ATUALIZA%20CREDENCIAIS.png)
 
-3. Desabilita Empresa
+
+3. Atualiza dados empresa
+
+![](https://github.com/wanessarodnasc/easy-pay/blob/master/src/main/resources/documents/ATUALIZAR%20DADOS.png)
+
+
+4. Desabilita Empresa
 
 ![](https://github.com/wanessarodnasc/easy-pay/blob/master/src/main/resources/documents/DESABILITAR%20EMPRESA.png)
 
